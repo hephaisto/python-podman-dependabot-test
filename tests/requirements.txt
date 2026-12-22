@@ -23,7 +23,7 @@ attrs==26.1.0
     # via aiohttp
 bidict==0.24.1
     # via python-socketio
-certifi==2026.11.20
+certifi==2026.10.18
     # via
     #   httpcore
     #   httpx
