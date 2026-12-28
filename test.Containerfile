@@ -1,4 +1,4 @@
-FROM docker.io/library/debian:13.4
+FROM docker.io/library/debian:13@sha256:44d3090379a2b9c3035efbb6c4176fcd8f10c4ee8cb929b545126f6dc320b02f
 ARG build_container
 ENV SOURCE_DATE_EPOCH=1700000000
 
