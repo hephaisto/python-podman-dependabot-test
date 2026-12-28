@@ -1,0 +1,10 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended"
+  ],
+  "abandonmentThreshold": "1 year",
+  "automerge": true,
+  "automergeType": "branch",
+  "reviewers": ["hephaisto"]
+}
