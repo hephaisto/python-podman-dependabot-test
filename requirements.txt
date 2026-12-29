@@ -50,7 +50,7 @@ httptools==0.9.0
     # via uvicorn
 httpx==0.29.0
     # via nicegui
-idna==3.20
+idna==3.22
     # via
     #   anyio
     #   httpx
