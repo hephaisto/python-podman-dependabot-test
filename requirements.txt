@@ -70,7 +70,7 @@ multidict==6.9.1
     # via
     #   aiohttp
     #   yarl
-nicegui==3.17.1
+nicegui==3.19.0
     # via python-podman-dependabot-test (src/pyproject.toml)
 orjson==3.13.0
     # via nicegui
