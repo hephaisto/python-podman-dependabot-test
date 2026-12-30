@@ -6,5 +6,6 @@
   "abandonmentThreshold": "1 year",
   "automerge": true,
   "automergeType": "branch",
-  "reviewers": ["hephaisto"]
+  "reviewers": ["hephaisto"],
+  "ignorePaths": []
 }
