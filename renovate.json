@@ -6,5 +6,10 @@
   "abandonmentThreshold": "1 year",
   "automerge": true,
   "automergeType": "branch",
-  "reviewers": ["hephaisto"]
+  "reviewers": ["hephaisto"],
+  "pip_requirements": {
+    "fileMatch": [
+      "(^|/)requirements\\.txt$"
+    ]
+  }
 }
