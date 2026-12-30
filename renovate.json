@@ -7,9 +7,5 @@
   "automerge": true,
   "automergeType": "branch",
   "reviewers": ["hephaisto"],
-  "pip_requirements": {
-    "fileMatch": [
-      "(^|/)requirements\\.txt$"
-    ]
-  }
+  "ignorePaths": []
 }
