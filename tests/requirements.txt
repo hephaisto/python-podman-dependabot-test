@@ -112,7 +112,7 @@ python-multipart==0.0.37
     # via nicegui
 python-slugify==10.0.1
     # via pytest-playwright
-python-socketio==5.20.0
+python-socketio==5.20.1
     # via nicegui
 pyyaml==6.0.5
     # via uvicorn
